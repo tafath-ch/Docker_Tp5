@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: visites-pod
+  labels:
+    app: visites
+spec:
+  containers:
+    - name: web
+      image: visites:v1
+      imagePullPolicy: IfNotPresent
+      ports:
+        - containerPort: 5000
